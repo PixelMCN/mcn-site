@@ -1,0 +1,65 @@
+:root {
+  /* Brand gold */
+  --gold-200: #FCF078;
+  --gold-400: #F0CC3C;
+  --gold-500: #E49C0C;
+  --gold-900: #661E0C;
+
+  /* Deepslate & obsidian foundations */
+  --obsidian-950: #0B0E16;
+  --slate-900: #111622;
+  --slate-850: #151B28;
+  --slate-800: #1A2130;
+  --slate-700: #252E3F;
+  --slate-600: #344158;
+  --slate-500: #465672;
+  /* WCAG 1.4.11 >= 3:1 control edge over slate-900/850/800 */
+  --border-control: #60728E;
+
+  /* Forged iron typography */
+  --iron-100: #F4F6F8;
+  --iron-300: #C4CED8;
+  --iron-500: #8594A6;
+
+  /* Semantic accents */
+  --emerald-300: #6EE7A0;
+  --emerald-500: #34D375;
+  --emerald-600: #1FA858;
+  --emerald-800: #115E32;
+
+  --diamond-300: #7DD3FC;
+  --diamond-400: #38BDF8;
+  --diamond-600: #0284C7;
+  --diamond-800: #0C4A6E;
+
+  --redstone-300: #FCA5A5;
+  --redstone-500: #E5484D;
+  --redstone-600: #C52D33;
+  --redstone-800: #7A1419;
+
+  /* Discord-only blurple */
+  --blurple-500: #5865F2;
+  --blurple-800: #343DA8;
+
+  /* Warning/maintenance accent from reference */
+  --blaze-400: #FB923C;
+  --blaze-500: #F97316;
+
+  /* Typography */
+  --font-display: 'Chakra Petch', sans-serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Restrained radii */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+
+  /* Layout */
+  --container-max: 1080px;
+  --gutter-desktop: 24px;
+  --gutter-mobile: 16px;
+  --header-height: 64px;
+
+  /* Accessibility */
+  --focus-ring: 2px solid var(--gold-200);
+}
